@@ -589,7 +589,7 @@ Information about all orders generated.
   <dd>Client IP address.</dd>
   <dd>Stored as Long.</dd>
   <dt>txn_id</dt>
-  <dd>Not sure about this??</dd>
+  <dd>Paypal transaction ID</dd>
   <dt>pay_date</dt>
   <dd>Date and time of order payment.</dd>
   <dt>support_date</dt>
@@ -601,7 +601,7 @@ Information about all orders generated.
   <dd>5 – Tried to paid but not succeed.</dd>
   <dd>99 – Refunded order.</dd>
   <dt>notes</dt>
-  <dd>Order notes.??</dd>
+  <dd>Order notes</dd>
 </dl>
 
 ### Usage
@@ -794,7 +794,7 @@ Stores support tickets and replies.
   <dt>read_date</dt>
   <dd>Time when ticket was read.</dd>
   <dt>ip_address</dt>
-  <dd>Didn't find where is used.??</dd>
+  <dd>IP Address of user created the ticket in Long.</dd>
   <dt>status</dt>
   <dd>Ticket status.</dd>
   <dd>0 - Default status.</dd>
@@ -1068,7 +1068,7 @@ Store user submitted product reviews.
 
 ### Usage
 
-?
+A user can add a review to his purchase from his purchases panel.
 
 ### Relations
 
