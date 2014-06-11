@@ -1,5 +1,7 @@
 # Open eShop Database Description
 
+![](http://i.imgur.com/L9hWdht.png)
+
 Currently Open eShop uses 17 tables.
 
 ##### Table of Contents
