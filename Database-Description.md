@@ -4,23 +4,23 @@ Currently Open eShop uses 17 tables.
 
 ##### Table of Contents
 
-[oe_roles](#Table:_oe_roles)
-[oe_access](#Table:_oe_access)
-[oe_users](#Table:_oe_users)
-[oe_categories](#Table:_oe_categories)
-[oe_visits](#Table:_oe_visits)
-[oe_config](#Table:_oe_config)
-[oe_content](#Table:_oe_content)
-[oe_products](#Table:_oe_products)
-[oe_orders](#Table:_oe_orders)
-[oe_licenses](#Table:_oe_licenses)
-[oe_downloads](#Table:_oe_downloads)
-[oe_tickets](#Table:_oe_tickets)
-[oe_coupons](#Table:_oe_coupons)
-[oe_posts](#Table:_oe_posts)
-[oe_forums](#Table:_oe_forums)
-[oe_reviews](#Table:_oe_reviews)
-[oe_affiliates](#Table:_oe_affiliates)
+* [oe_roles](#table-oe_roles)
+* [oe_access](#table-oe_access)
+* [oe_users](#table-oe_users)
+* [oe_categories](#table-oe_categories)
+* [oe_visits](#table-oe_visits)
+* [oe_config](#table-oe_config)
+* [oe_content](#table-oe_content)
+* [oe_products](#table-oe_products)
+* [oe_orders](#table-oe_orders)
+* [oe_licenses](#table-oe_licenses)
+* [oe_downloads](#table-oe_downloads)
+* [oe_tickets](#table-oe_tickets)
+* [oe_coupons](#table-oe_coupons)
+* [oe_posts](#table-oe_posts)
+* [oe_forums](#table-oe_forums)
+* [oe_reviews](#table-oe_reviews)
+* [oe_affiliates](#table-oe_affiliates)
 
 <a id="Table:_oe_roles"></a>
 ## Table oe_roles
@@ -1104,37 +1104,39 @@ Each forum post has a user, order and product assigned.
 <a id="Table:_oe_affiliates"></a>
 ## Table oe_affiliates
 
-
+Stores information about affiliates commissions.
 
 ### Fields
 
 <dl>
   <dt>id_affiliate</dt>
-  <dd></dd>
+  <dd>Unique field used as identifier.</dd>
   <dt>id_user</dt>
-  <dd></dd>
+  <dd>User ID associated to the commission.</dd>
   <dt>id_order</dt>
-  <dd></dd>
+  <dd>Order ID associated to the commission.</dd>
   <dt>id_order_payment</dt>
-  <dd></dd>
+  <dd>Order ID associated to commission payment.</dd>
   <dt>id_product</dt>
-  <dd></dd>
+  <dd>Product ID associated to the commission.</dd>
   <dt>percentage</dt>
-  <dd></dd>
+  <dd>Comission percentage.</dd>
+  <dd>Same as product affiliate percentage.</dd>
   <dt>amount</dt>
-  <dd></dd>
+  <dd>Commission for the affiliate.</dd>
   <dt>currency</dt>
-  <dd></dd>
+  <dd>Amount currency.</dd>
+  <dd>Same as product currency.</dd>
   <dt>created</dt>
-  <dd></dd>
+  <dd>Date which commission was generated.</dd>
   <dt>date_to_pay</dt>
-  <dd></dd>
+  <dd>Date which affiliate will get paid.</dd>
   <dt>date_paid</dt>
-  <dd></dd>
+  <dd>Date which affiliate received payment.</dd>
   <dt>ip_address</dt>
-  <dd></dd>
+  <dd>IP address who made product purchase.</dd>
   <dt>status</dt>
-  <dd></dd>
+  <dd>Status of the commission.</dd>
   <dd>0 - Created.</dd>
   <dd>1 - Paid.</dd>
   <dd>5 - Tried to paid but not succeed.</dd>
@@ -1144,11 +1146,11 @@ Each forum post has a user, order and product assigned.
 
 ### Usage
 
-
+Table used to manage generated affiliate commissions including payments.
 
 ### Relations
 
-
+Each commission has a user, order and product assigned.
 
 ### Version
 
