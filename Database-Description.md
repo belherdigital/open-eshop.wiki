@@ -219,7 +219,7 @@ Each user has a role assigned.
 <a id="Table:_oe_categories"></a>
 ## Table oe_categories
 
-Categories that can be assigned to advertisements.
+Categories that can be assigned to products.
 
 ### Fields
 
@@ -249,7 +249,7 @@ Categories can be added, edited or removed at `/oc-panel/category`.
 
 ### Relations
 
-Each advertisement has a category assigned.
+Each product has a category assigned.
 
 ### Version
 
@@ -491,7 +491,7 @@ Information about all products created.
   <dd>0 is inactive (not displayed).</dd>
   <dd>1 is active.</dd>
   <dt>has_images</dt>
-  <dd>If the advertisement has images.</dd>
+  <dd>If the product has images.</dd>
   <dd>0 if no images, 1 if has at least one image.</dd>
   <dt>file_name</dt>
   <dd>Encoded product file name.</dd>
